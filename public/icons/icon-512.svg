@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg512" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071022" />
+      <stop offset="100%" stop-color="#020307" />
+    </linearGradient>
+    <radialGradient id="redGlow" cx="50%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#ff2e43" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ff2e43" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="beamL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffbe76" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#ff9436" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#ff9436" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="88" fill="url(#bg512)" />
+  <rect x="14" y="14" width="484" height="484" rx="76" fill="none" stroke="#1c2a49" stroke-width="5" />
+  <ellipse cx="256" cy="226" rx="200" ry="150" fill="url(#redGlow)" />
+  <!-- Sleeper Bus Body -->
+  <rect x="86" y="102" width="340" height="264" rx="46" fill="#0b111e" stroke="#2f436f" stroke-width="7" />
+  <!-- Roof AC Unit -->
+  <rect x="166" y="84" width="180" height="26" rx="10" fill="#101829" stroke="#2f436f" stroke-width="4" />
+  <!-- Windshield -->
+  <rect x="112" y="132" width="288" height="132" rx="20" fill="#061022" stroke="#4565d6" stroke-opacity="0.65" stroke-width="4" />
+  <!-- Blue cabin LED glow inside -->
+  <rect x="122" y="140" width="268" height="8" rx="4" fill="#5c7cfa" fill-opacity="0.45" />
+  <!-- Rain streaks -->
+  <g stroke="#8ba6e8" stroke-opacity="0.32" stroke-width="3" stroke-linecap="round">
+    <line x1="150" y1="146" x2="136" y2="210" />
+    <line x1="196" y1="168" x2="184" y2="242" />
+    <line x1="252" y1="146" x2="244" y2="182" />
+    <line x1="330" y1="148" x2="314" y2="228" />
+    <line x1="368" y1="176" x2="356" y2="248" />
+  </g>
+  <!-- Red LED Destination Display -->
+  <rect x="148" y="168" width="216" height="62" rx="10" fill="#190509" stroke="#661424" stroke-width="3" />
+  <text x="256" y="213" text-anchor="middle" font-family="monospace" font-weight="700" font-size="48" fill="#ff3b4f" letter-spacing="4">23:30</text>
+  <!-- Headlights -->
+  <circle cx="152" cy="316" r="44" fill="url(#beamL)" />
+  <circle cx="360" cy="316" r="44" fill="url(#beamL)" />
+  <ellipse cx="152" cy="316" rx="28" ry="17" fill="#ffd8a8" />
+  <ellipse cx="360" cy="316" rx="28" ry="17" fill="#ffd8a8" />
+  <!-- Grille -->
+  <rect x="206" y="304" width="100" height="24" rx="6" fill="#162033" stroke="#2c3e66" stroke-width="2" />
+  <line x1="214" y1="312" x2="298" y2="312" stroke="#304670" stroke-width="2.5" />
+  <line x1="214" y1="320" x2="298" y2="320" stroke="#304670" stroke-width="2.5" />
+  <!-- Tires -->
+  <rect x="116" y="362" width="58" height="32" rx="10" fill="#030508" stroke="#2c3e66" stroke-width="4" />
+  <rect x="338" y="362" width="58" height="32" rx="10" fill="#030508" stroke="#2c3e66" stroke-width="4" />
+  <text x="256" y="438" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="26" fill="#d9e2f5" letter-spacing="6">BẾN VỀ KHÔNG SỐ</text>
+</svg>

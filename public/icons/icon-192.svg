@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050b18" />
+      <stop offset="100%" stop-color="#020308" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#ff2e43" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#ff2e43" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="192" height="192" rx="34" fill="url(#bg)" />
+  <rect x="6" y="6" width="180" height="180" rx="30" fill="none" stroke="#1e2d4d" stroke-width="2" />
+  <ellipse cx="96" cy="92" rx="74" ry="54" fill="url(#glow)" />
+  <!-- Bus Silhouette -->
+  <rect x="34" y="42" width="124" height="96" rx="18" fill="#0b111f" stroke="#2c3e66" stroke-width="3" />
+  <!-- Windshield -->
+  <rect x="44" y="54" width="104" height="46" rx="8" fill="#071124" stroke="#3b5bdb" stroke-opacity="0.6" stroke-width="2" />
+  <!-- Rain streaks -->
+  <line x1="60" y1="58" x2="54" y2="86" stroke="#6c8cd5" stroke-opacity="0.35" stroke-width="1.6" />
+  <line x1="128" y1="62" x2="122" y2="92" stroke="#6c8cd5" stroke-opacity="0.35" stroke-width="1.6" />
+  <line x1="94" y1="56" x2="90" y2="74" stroke="#6c8cd5" stroke-opacity="0.25" stroke-width="1.2" />
+  <!-- LED clock 23:30 -->
+  <rect x="58" y="66" width="76" height="24" rx="4" fill="#180509" stroke="#5b1420" stroke-width="1.2" />
+  <text x="96" y="84" text-anchor="middle" font-family="monospace" font-weight="700" font-size="18" fill="#ff3b4d" letter-spacing="1.5">23:30</text>
+  <!-- Headlights -->
+  <ellipse cx="58" cy="118" rx="12" ry="7" fill="#ffb86b" />
+  <ellipse cx="134" cy="118" rx="12" ry="7" fill="#ffb86b" />
+  <!-- Grille -->
+  <rect x="78" y="114" width="36" height="8" rx="2" fill="#182236" />
+  <!-- Wheels -->
+  <rect x="46" y="136" width="22" height="12" rx="4" fill="#030508" stroke="#2c3e66" stroke-width="1.5" />
+  <rect x="124" y="136" width="22" height="12" rx="4" fill="#030508" stroke="#2c3e66" stroke-width="1.5" />
+  <text x="96" y="169" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="11" fill="#8fa3c8" letter-spacing="2">CHUYẾN XE ĐÊM</text>
+</svg>

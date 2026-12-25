@@ -1,0 +1,26 @@
+{
+  "name": "Chuyến Xe 23:30: Bến Về Không Số",
+  "short_name": "Chuyến Xe 23:30",
+  "description": "Game kinh dị 3D góc nhìn thứ nhất lấy bối cảnh chuyến xe giường nằm đêm mưa Việt Nam.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#04070d",
+  "theme_color": "#04070d",
+  "icons": [
+    {
+      "src": "./icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
